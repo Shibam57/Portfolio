@@ -1,0 +1,1 @@
+export const transitions = { fast: { duration: .18 }, normal: { duration: .35, ease: [.22, 1, .36, 1] }, slow: { duration: .55 }, spring: { type: 'spring', stiffness: 180, damping: 24 }, reduced: { duration: 0 } };

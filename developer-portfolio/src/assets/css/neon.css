@@ -1,0 +1,37 @@
+/* Tailwind handles grid/spacing and responsive utility layout; external CSS handles custom effects. */
+:root{--color-border:#343155;--shadow-purple:0 0 32px #915eff26}
+body{background:radial-gradient(ellipse at 20% 0%,#111331 0%,transparent 40%),#050816}
+.neon-section{background-image:radial-gradient(ellipse at 6% 30%,#915eff0c,transparent 45%),radial-gradient(ellipse at 94% 75%,#00e5ff09,transparent 45%)}
+.neon-section::before{content:'';position:absolute;z-index:-1;inset:0;background-image:linear-gradient(#915eff0a 1px,transparent 1px),linear-gradient(90deg,#915eff0a 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at center,transparent 28%,#000 100%);pointer-events:none}
+.hero{overflow:hidden;background:radial-gradient(ellipse at 75% 45%,#46208f43,transparent 56%),radial-gradient(ellipse at 15% 10%,#0c667a24,transparent 50%)}
+.hero::after{content:'';position:absolute;inset:-10%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 80% 30%,#915eff25,transparent 40%),radial-gradient(ellipse at 25% 75%,#00e5ff15,transparent 45%);animation:nebula-drift 12s ease-in-out infinite alternate}
+@keyframes nebula-drift{to{transform:translate3d(-4%,3%,0) scale(1.08)}}
+.neon-heading{background-size:200% 100%;background-image:linear-gradient(110deg,#f5ecff,#b794ff,#38e7ff,#b794ff,#f5ecff);animation:neon-sweep 6s linear infinite;filter:drop-shadow(0 0 20px #915eff44)}
+@keyframes neon-sweep{to{background-position:200% 50%}}
+.neon-chip{color:#d6c5ff;background:#915eff12;border:1px solid #915eff55;box-shadow:0 0 14px #915eff17}
+.neon-chip svg{color:#67e8f9}
+.hero-art{position:relative}.hero-art::before{content:'';position:absolute;inset:8%;border-radius:50%;background:radial-gradient(ellipse,#915eff21,transparent 70%);filter:blur(26px);animation:glow-breathe 5s ease-in-out infinite;pointer-events:none}
+@keyframes glow-breathe{50%{opacity:.48;transform:scale(.94)}}
+.glass-card{background:radial-gradient(ellipse at top right,#915eff12,transparent 58%),linear-gradient(145deg,#151a32,#0c1022);border-color:#343155}
+.neon-tilt{position:relative;transform-style:preserve-3d;--spot-x:50%;--spot-y:50%}
+.neon-tilt>.glass-card{position:relative;overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.neon-tilt>.glass-card::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--spot-x) var(--spot-y),#b794ff16,transparent 48%);transition:opacity .3s}
+.neon-tilt:hover>.glass-card::after{opacity:1}
+.neon-tilt:hover>.glass-card{border-color:#a78bfa;box-shadow:0 0 30px #915eff38,0 15px 35px #0005}
+.btn-primary{box-shadow:0 0 22px #915eff48}.btn-primary:hover{box-shadow:0 0 36px #915eff88}.btn-outline:hover{box-shadow:0 0 20px #00e5ff22}
+.skill-card{padding:16px!important;min-height:174px;height:100%;text-align:center}
+.skill-logo-wrap{color:var(--skill-accent);background:color-mix(in srgb,var(--skill-accent) 10%,#090d1b);border:1px solid color-mix(in srgb,var(--skill-accent) 48%,transparent);box-shadow:0 0 18px color-mix(in srgb,var(--skill-accent) 23%,transparent);position:relative}
+.skill-logo{filter:drop-shadow(0 0 8px var(--skill-accent));transition:transform .35s,filter .35s;animation:logo-pulse 4s ease-in-out infinite}
+.skill-card:hover .skill-logo{transform:translateY(-4px) scale(1.13);filter:drop-shadow(0 0 14px var(--skill-accent))}
+.skill-card h3{font-size:.98rem;margin:3px 0 0}.skill-card p{font-size:.74rem}
+@keyframes logo-pulse{50%{filter:drop-shadow(0 0 3px var(--skill-accent))}}
+.orbit-tech-label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--skill-accent);filter:drop-shadow(0 0 7px var(--skill-accent));white-space:nowrap;pointer-events:none}
+.orbit-tech-label small{font:600 10px var(--font-code);color:#f8fafc;background:#080c1ce8;border:1px solid var(--skill-accent);padding:2px 5px;border-radius:5px}
+.project-universe{border:1px solid #62509a;border-radius:22px;background:radial-gradient(ellipse at 80% 50%,#915eff25,transparent 65%),#0c1021;overflow:hidden;box-shadow:0 0 30px #915eff20;margin-bottom:28px}
+.scene-host.scene-projects{height:290px}.project-universe h3{color:#e8deff}.project-media{aspect-ratio:16/10}.project-image{transition:transform .65s ease,filter .4s;display:block;object-fit:cover}.project-card:hover .project-image{transform:scale(1.045);filter:saturate(1.18)}
+.project-art-label{position:absolute;bottom:9px;left:9px;padding:4px 8px;border:1px solid #8793c955;border-radius:6px;background:#050816e8;color:#c4c9de;font:500 .6rem var(--font-code)}
+.project-card .card-body{border-top:1px solid #915eff35}.project-card .card-body h3{color:#eee8ff}.filter-btn[aria-pressed=true]{box-shadow:0 0 18px #915eff55}.stat strong{text-shadow:0 0 18px #915eff55}.timeline-marker{box-shadow:0 0 24px #915eff55}.certificate-card:hover{box-shadow:0 0 28px #915eff38}
+.navbar{box-shadow:0 8px 32px #05081666}.desktop-nav a[aria-current=location]{text-shadow:0 0 10px #915eff}
+@media(max-width:540px){.skill-card{min-height:150px;padding:10px!important}.skill-logo-wrap{width:52px;height:52px}.skill-logo{width:29px;height:29px}.scene-host.scene-projects{height:235px}.hero-tech{margin-top:14px}}
+@media(prefers-reduced-motion:reduce){.neon-tilt{transform:none!important}.hero-art::before,.hero::after,.skill-logo,.neon-heading{animation:none!important}}
+html[data-motion=reduced] .neon-tilt{transform:none!important}

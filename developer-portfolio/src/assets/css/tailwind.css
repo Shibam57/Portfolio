@@ -1,0 +1,6 @@
+/* Tailwind v4 utilities, without Preflight: existing component reset remains authoritative. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@theme { --color-space: #050816; --color-neon-purple: #b794ff; --color-neon-cyan: #00e5ff; --color-panel: #101528; }
+@theme { --color-powder-blue:#8DB9F0; --color-lavender-white:#E9E8F8; --color-sunset-peach:#F5B69E; }
