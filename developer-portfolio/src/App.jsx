@@ -7,7 +7,7 @@ import ScrollProgress from '@/components/ui/ScrollProgress';
 import CustomCursor from '@/components/ui/CustomCursor';
 import BackToTop from '@/components/ui/BackToTop';
 import Hero from '@/sections/Hero';
-import About from '@/sections/About';
+import About from '@/sections/About';      
 import Skills from '@/sections/Skills';
 import Projects from '@/sections/Projects'; 
 import Experience from '@/sections/Experience';
