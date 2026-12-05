@@ -10,9 +10,7 @@ export default function Hero() {
         <HeroContent />
         <div className="hero-art">
           <SceneHost component={HeroCanvas} kind="hero" />
-          <div className="visual-caption">
-            
-          </div>
+          
         </div>
       </div>
       <ScrollIndicator />
