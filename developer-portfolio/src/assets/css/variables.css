@@ -1,2 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-:root{color-scheme:dark;--color-background:#050816;--color-surface:#101528;--color-primary:#915eff;--color-primary-light:#b794ff;--color-secondary:#00e5ff;--color-text:#f8fafc;--color-text-muted:#a1a1b5;--color-border:#292d46;--color-border-hover:#65549a;--color-success:#86efac;--font-body:Inter,system-ui,sans-serif;--font-heading:'Space Grotesk',Inter,system-ui,sans-serif;--font-code:'JetBrains Mono',monospace;--radius-md:12px;--radius-lg:20px;--shadow-purple:0 0 32px #915eff1f;--gradient-primary:linear-gradient(110deg,#b794ff,#915eff);--container:1200px;--nav-height:74px;}
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+:root {
+  color-scheme: dark;
+  --color-background: #050816;
+  --color-surface: #101528;
+  --color-primary: #915eff;
+  --color-primary-light: #b794ff;
+  --color-secondary: #00e5ff;
+  --color-text: #f8fafc;
+  --color-text-muted: #a1a1b5;
+  --color-border: #292d46;
+  --color-border-hover: #65549a;
+  --color-success: #86efac;
+  --font-body: Inter, system-ui, sans-serif;
+  --font-heading: "Space Grotesk", Inter, system-ui, sans-serif;
+  --font-code: "JetBrains Mono", monospace;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-purple: 0 0 32px #915eff1f;
+  --gradient-primary: linear-gradient(110deg, #b794ff, #915eff);
+  --container: 1200px;
+  --nav-height: 74px;
+}

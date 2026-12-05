@@ -1,5 +1,63 @@
-import js from '@eslint/js';
-import globals from 'globals';
-import hooks from 'eslint-plugin-react-hooks';
-import refresh from 'eslint-plugin-react-refresh';
-export default [{ ignores: ['dist', 'node_modules'] }, { ...js.configs.recommended, files: ['**/*.{js,jsx}'], languageOptions: { ecmaVersion: 'latest', sourceType: 'module', globals: { ...globals.browser, ...globals.node }, parserOptions: { ecmaFeatures: { jsx: true } } }, plugins: { 'react-hooks': hooks, 'react-refresh': refresh }, rules: { ...hooks.configs.recommended.rules, 'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]', argsIgnorePattern: '^_' }], 'react-refresh/only-export-components': 'off' } }];
+import js from "@eslint/js";
+import globals from "globals";
+import react from "eslint-plugin-react";
+import hooks from "eslint-plugin-react-hooks";
+import refresh from "eslint-plugin-react-refresh";
+
+export default [
+  {
+    ignores: ["dist", "node_modules"],
+  },
+
+  {
+    ...js.configs.recommended,
+
+    files: ["**/*.{js,jsx}"],
+
+    languageOptions: {
+      ecmaVersion: "latest",
+      sourceType: "module",
+
+      globals: {
+        ...globals.browser,
+        ...globals.node,
+      },
+
+      parserOptions: {
+        ecmaFeatures: {
+          jsx: true,
+        },
+      },
+    },
+
+    plugins: {
+      react,
+      "react-hooks": hooks,
+      "react-refresh": refresh,
+    },
+
+    settings: {
+      react: {
+        version: "detect",
+      },
+    },
+
+    rules: {
+      ...hooks.configs.recommended.rules,
+
+      "react/jsx-uses-vars": "error",
+
+      "react/react-in-jsx-scope": "off",
+
+      "no-unused-vars": [
+        "error",
+        {
+          varsIgnorePattern: "^_",
+          argsIgnorePattern: "^_",
+        },
+      ],
+
+      "react-refresh/only-export-components": "off",
+    },
+  },
+];

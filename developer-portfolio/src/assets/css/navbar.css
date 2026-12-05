@@ -1,1 +1,65 @@
-.navbar{position:sticky;top:0;z-index:90;background:#050816d9;backdrop-filter:blur(16px);border-bottom:1px solid #24273d}.nav-inner{height:var(--nav-height);display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:700 1.75rem var(--font-heading);letter-spacing:-.06em;color:#f8fafc;white-space:nowrap}.brand span{color:#915eff}.desktop-nav{display:flex;align-items:center;gap:20px;font-size:.78rem;color:#a1a1b5}.desktop-nav a{white-space:nowrap;transition:color .2s}.desktop-nav a[aria-current=location],.mobile-menu a[aria-current=location]{color:#b794ff}.nav-cta{display:flex;gap:10px;align-items:center;color:#d9c8ff;border:1px solid #65549a;border-radius:9px;padding:9px 13px;font-size:.8rem;white-space:nowrap}.menu-toggle,.mobile-menu{display:none}.mobile-menu{padding:10px 24px 18px;border-top:1px solid var(--color-border);background:#101528}.mobile-menu a{display:block;padding:10px 6px;border-bottom:1px solid #24273d;font-size:.95rem}
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background: #050816d9;
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid #24273d;
+}
+.nav-inner {
+  height: var(--nav-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand {
+  font: 700 1.75rem var(--font-heading);
+  letter-spacing: -0.06em;
+  color: #f8fafc;
+  white-space: nowrap;
+}
+.brand span {
+  color: #915eff;
+}
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 0.78rem;
+  color: #a1a1b5;
+}
+.desktop-nav a {
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+.desktop-nav a[aria-current="location"],
+.mobile-menu a[aria-current="location"] {
+  color: #b794ff;
+}
+.nav-cta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: #d9c8ff;
+  border: 1px solid #65549a;
+  border-radius: 9px;
+  padding: 9px 13px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.menu-toggle,
+.mobile-menu {
+  display: none;
+}
+.mobile-menu {
+  padding: 10px 24px 18px;
+  border-top: 1px solid var(--color-border);
+  background: #101528;
+}
+.mobile-menu a {
+  display: block;
+  padding: 10px 6px;
+  border-bottom: 1px solid #24273d;
+  font-size: 0.95rem;
+}
