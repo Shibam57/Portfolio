@@ -11,8 +11,7 @@ export default function Hero() {
         <div className="hero-art">
           <SceneHost component={HeroCanvas} kind="hero" />
           <div className="visual-caption">
-            <span>01 / DEVELOPER UNIVERSE</span>
-            <span>INTERACTIVE SYSTEM</span>
+            
           </div>
         </div>
       </div>
